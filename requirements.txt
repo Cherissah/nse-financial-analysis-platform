@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+yfinance
+joblib
+flask
+gunicorn
+prometheus-client
+pytest
+python-dotenv
